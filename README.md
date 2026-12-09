@@ -25,3 +25,16 @@ code --version
 1.146.0
 69047191fc427f2f92828279aae1d90d8eeda7ab
 x64
+```
+
+
+## Reflection
+
+### 1. What did the AI get right, and what did it get wrong or leave out?
+The AI got the main function right. It correctly calculates the average and returns 0 if the list is empty, which was part of the lab requirements. However, it didn't include any tests, so additional tests had to be written and run to check if the function worked properly.
+
+### 2. Why should you write tests before trusting AI-generated code?
+AI-generated code may look correct but can still have errors. Tests help verify that the code works as expected, including in cases that might not be obvious at first.
+
+### 3. Why does it matter that your commits show your real name and email?
+Using a real name and email in Git commits makes it easier to identify who made each change. This is especially important when working in a team because everyone should be accountable for their own contributions. It also helps make sure that each person's work is properly credited.
